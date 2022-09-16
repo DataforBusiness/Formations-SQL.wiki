@@ -2,7 +2,7 @@
 
 Vous trouverez ici tout le code nécessaire aux cours dispensés sur la chaine YouTube [Data For Business](https://www.youtube.com/channel/UCr-FFU1ce_KbX4X1070PxBw) 👍 
 
-# Formation SQL Pratique des requêtes de niveau intermédiaire
+# Formation SQL Pratique des requêtes de niveau intermédiaire.
 
 Dans cette formation, nous allons aborder différentes requêtes mêlant plusieurs composantes comme : 
 * Select & from
@@ -10,7 +10,11 @@ Dans cette formation, nous allons aborder différentes requêtes mêlant plusieu
 * Group by & having
 * Join
 
-Vous pouvez pratiquer directement en ligne sur le site [Paiza](https://paiza.io/) qui propose un compilateur de code MySQL en ligne, sans installer aucun logiciel. _Plutôt pratique pour s'entrainer et tests ses requêtes._ 🥇  
+Mais aussi et surtout, comment configurer un espace sur son ordinateur pour exécuter des requêtes en local. Pour y parvenir, vous allez avoir besoin de différents outils open source (c'est à dire gratuit) : 
+1. WAMP Server (MAMP Server si vous êtes sur MAC OS)
+2. MySQL Workbench (j'utilise la version 8.0 CE)
+
+Contrairement au niveau 1, l'execution des requêtes se fera sur MySQL Workbench, vous passez maintenant à un autre level :sunglasses:
 
 Dans ce 2ème niveau, nous allons approfondir les requêtes d'interrogation de bases (requêtes avancées) mais aussi les requêtes de paramétrages (modifier une table, ajouter une clé, etc.).
 
