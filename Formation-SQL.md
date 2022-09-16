@@ -19,8 +19,8 @@ Vous pouvez pratiquer directement en ligne sur le site [Paiza](https://paiza.io/
 CREATE TABLE client
 ( 
     ID_CLIENT integer, 
-    NOM varchar(100), 
-    PRENOM  varchar(100),
+    PRENOM varchar(100), 
+    NOM varchar(100),
     GENRE varchar(1)
     
 );
@@ -39,12 +39,12 @@ Après avoir copié-collé le code permettant de créer les tables, vous pouvez 
 ### Insertion dans la table **client**
 
 ```MYSQL
-INSERT INTO client (ID_CLIENT, NOM, PRENOM, GENRE) VALUES (1, 'Cathy', 'Tuche', 'F');
-INSERT INTO client (ID_CLIENT, NOM, PRENOM, GENRE) VALUES (2, 'Mike', 'Tyson', 'M');
-INSERT INTO client (ID_CLIENT, NOM, PRENOM, GENRE) VALUES (3, 'Bill', 'Keaton', 'F');
-INSERT INTO client (ID_CLIENT, NOM, PRENOM, GENRE) VALUES (4, 'Billus', 'Mercury', 'M');
-INSERT INTO client (ID_CLIENT, NOM, PRENOM, GENRE) VALUES (5, 'Billas', 'Jobs', 'F');
-INSERT INTO client (ID_CLIENT, NOM, PRENOM, GENRE) VALUES (6, 'Johhny', 'Depp', 'M');
+INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (1, 'Cathy', 'Tuche', 'F');
+INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (2, 'Mike', 'Tyson', 'M');
+INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (3, 'Bill', 'Keaton', 'F');
+INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (4, 'Billus', 'Mercury', 'M');
+INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (5, 'Billas', 'Jobs', 'F');
+INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (6, 'Johhny', 'Depp', 'M');
 ```
 
 ### Insertion dans la table **client_ville**
@@ -69,5 +69,19 @@ SELECT * FROM client;
 b. Retourner les lignes dont les prénoms commencent par "Bi" de la table **client**  _SELECT_, _FROM_, _WHERE_ et _LIKE_
 
 ```MYSQL
-SELECT * FROM client;
+SELECT * FROM client WHERE PRENOM LIKE "Bi%";
 ```
+
+c. Retourner l'ensemble des lignes de la table **client** en ordonnant par les nom par ordre alphabétique. Utilisez les clauses _SELECT_, _FROM_ et _ORDER BY_
+
+```MYSQL
+SELECT * FROM client ORDER BY NOM ASC;
+```
+
+d. Retourner le nombre de Femmes et d'Hommes dans la base **client** en utilisant les clauses _SELECT_, _FROM_ et _GROUP BY_
+
+```MYSQL
+SELECT GENRE, count(*) as 'Nombre' FROM client GROUP BY GENRE;
+```
+
+e. Retourner le prénom, nom, genre et ville des clients en utilisant les clauses _SELECT_, _FROM_ et _JOIN_
