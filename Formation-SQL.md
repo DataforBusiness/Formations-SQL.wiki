@@ -13,7 +13,9 @@ Dans cette formation, nous avons abordé différentes requêtes mêlant plusieur
 
 Vous pouvez pratiquer directement en ligne sur le site [Paiza](https://paiza.io/) qui propose un compilateur de code MySQL en ligne, sans installer aucun logiciel. _Plutôt pratique pour s'entrainer et tests ses requêtes._ 🥇  
 
-## 1. Pour la création des tables veuillez saisir le code suivant :
+## 1. Création des tables
+
+Pour la création des tables veuillez saisir le code suivant :
 
 ```MYSQL
 CREATE TABLE client
@@ -34,7 +36,9 @@ CREATE TABLE client_ville
 
 Après avoir copié-collé le code permettant de créer les tables, vous pouvez utiliser le code suivant pour créer des lignes dans ces tables. L'objectif n'est pas de générer des millions de lignes mais d'en avoir suffisamment pour faire des requêtes de test.
 
-## 2. Insérer des lignes de données à partir du code suivant :
+## 2. Insertion des données
+
+Insérer des lignes de données à partir du code suivant :
 
 ### Insertion dans la table **client**
 
@@ -56,7 +60,7 @@ INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (5, 'New-York');
 INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (6, 'Londres');
 ```
 
-## 3. Pratiquer avec les requêtes
+## 3. Pratiquer les requêtes
 
 Pour s'exercer sur les composantes vues en théorie, je propose ci-dessous différentes requêtes. Pour rappel, vous pouvez tester ces requêtes directement en ligne sur [Paiza](https://paiza.io/). Seul prérequis, avoir suivi les étapes précédentes 1 et 2
 
