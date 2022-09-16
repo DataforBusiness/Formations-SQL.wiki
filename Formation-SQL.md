@@ -58,7 +58,7 @@ INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (6, 'Londres');
 
 ## 3. Pratiquer avec les requêtes
 
-Pour s'exercer sur les composantes vues en théorie, je propose ci-dessous différentes requêtes.
+Pour s'exercer sur les composantes vues en théorie, je propose ci-dessous différentes requêtes. Pour rappel, vous pouvez tester ces requêtes directement en ligne sur [Paiza](https://paiza.io/). Seul prérequis, avoir suivi les étapes précédentes 1 et 2
 
 a. Retourner l'ensemble des lignes de la table **client** en utilisant les clauses _SELECT_ et _FROM_
 
@@ -84,4 +84,11 @@ d. Retourner le nombre de Femmes et d'Hommes dans la base **client** en utilisan
 SELECT GENRE, count(*) as 'Nombre' FROM client GROUP BY GENRE;
 ```
 
-e. Retourner le prénom, nom, genre et ville des clients en utilisant les clauses _SELECT_, _FROM_ et _JOIN_
+e. Retourner le prénom, nom, genre et ville de la table **client** (même ceux absent de la table **client_ville**) en utilisant les clauses _SELECT_, _FROM_ et _JOIN_
+
+```MYSQL
+SELECT PRENOM, NOM, GENRE, VILLE FROM client cl 
+LEFT JOIN client_ville cv on cl.ID_CLIENT = cv.ID_CLIENT;
+```
+
+
