@@ -7,14 +7,12 @@ Vous trouverez ici tout le code nécessaire aux cours dispensés sur la chaine Y
 Dans cette formation, nous allons aborder différentes requêtes mêlant plusieurs composantes comme : 
 * Select & from
 * Where
-* Order by
-* Group by
+* Group by & having
 * Join
-* having
 
 Vous pouvez pratiquer directement en ligne sur le site [Paiza](https://paiza.io/) qui propose un compilateur de code MySQL en ligne, sans installer aucun logiciel. _Plutôt pratique pour s'entrainer et tests ses requêtes._ 🥇  
 
-Dans ce 2ème niveau, nous allons approfondir les requêtes d'interrogation de bases mais aussi les requêtes de paramétrages.
+Dans ce 2ème niveau, nous allons approfondir les requêtes d'interrogation de bases (requêtes avancées) mais aussi les requêtes de paramétrages (modifier une table, ajouter une clé, etc.).
 
 ## 1. Création des tables
 
