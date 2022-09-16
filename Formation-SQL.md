@@ -1,4 +1,4 @@
-**# Bienvenue sur le Wiki Requetes-SQL !**
+# Bienvenue sur le Wiki Requetes-SQL !
 
 Vous trouverez ici tout le code nécessaire aux cours dispensés sur la chaine YouTube [Data For Business](https://www.youtube.com/channel/UCr-FFU1ce_KbX4X1070PxBw) 👍 
 
@@ -11,7 +11,7 @@ Dans cette formation, nous avons abordé différentes requêtes mêlant plusieur
 * Group by
 * Join
 
-Vous pouvez pratiquer direcement en ligne sur le site [Paiza](https://paiza.io/) qui propose un executeur de code SQL en ligne, sans installer aucun logiciel. _Plutôt pratique pour s'entrainer et tests ses requêtes._ 🥇  
+Vous pouvez pratiquer directement en ligne sur le site [Paiza](https://paiza.io/) qui propose un compilateur de code MySQL en ligne, sans installer aucun logiciel. _Plutôt pratique pour s'entrainer et tests ses requêtes._ 🥇  
 
 ## 1. Pour la création des tables veuillez saisir le code suivant :
 
@@ -66,3 +66,8 @@ a. Retourner l'ensemble des lignes de la table **client** en utilisant les claus
 SELECT * FROM client;
 ```
 
+b. Retourner les lignes dont les prénoms commencent par "Bi" de la table **client**  _SELECT_, _FROM_, _WHERE_ et _LIKE_
+
+```MYSQL
+SELECT * FROM client;
+```
