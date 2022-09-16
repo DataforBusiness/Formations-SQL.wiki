@@ -15,15 +15,18 @@ voici le contenu nécessaire pour pratiquer sur le site [Paiza](https://paiza.io
 
 ## Pour la création des tables veuillez saisir le code suivant :
 
+```MYSQL
 CREATE TABLE nom_prenom
 ( 
-ID integer, 
-FIRST_NAME varchar(100),
-LAST_NAME varchar(100)  
+   ID integer, 
+   FIRST_NAME varchar(100),
+   LAST_NAME varchar(100)  
 );
 
 CREATE TABLE ville_naissance
 (
-ID integer,
-VILLE varchar(100)
+   ID integer,
+   VILLE varchar(100)
 );
+```
+
