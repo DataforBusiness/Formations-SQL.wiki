@@ -1,19 +1,19 @@
-Bienvenue sur le Wiki Requetes-SQL !
+**# Bienvenue sur le Wiki Requetes-SQL !**
 
 Vous trouverez ici tout le code nécessaire aux cours dispensés sur la chaine YouTube [Data For Business](https://www.youtube.com/channel/UCr-FFU1ce_KbX4X1070PxBw) 👍 
 
-# 1. Formation SQL Pratique des requêtes classiques 
+# Formation SQL Pratique des requêtes classiques 
 
 Dans cette formation, nous avons abordé différentes requêtes mêlant plusieurs composantes comme : 
 * Select & from
-* where
-* order by
-* group by
-* join
+* Where
+* Order by
+* Group by
+* Join
 
-voici le contenu nécessaire pour pratiquer sur le site [Paiza](https://paiza.io/)
+Vous pouvez pratiquer direcement en ligne sur le site [Paiza](https://paiza.io/) qui propose un executeur de code SQL en ligne, sans installer aucun logiciel. _Plutôt pratique pour s'entrainer et tests ses requêtes._ 🥇  
 
-## Pour la création des tables veuillez saisir le code suivant :
+## 1. Pour la création des tables veuillez saisir le code suivant :
 
 ```MYSQL
 CREATE TABLE client
@@ -34,7 +34,7 @@ CREATE TABLE client_ville
 
 Après avoir copié-collé le code permettant de créer les tables, vous pouvez utiliser le code suivant pour créer des lignes dans ces tables. L'objectif n'est pas de générer des millions de lignes mais d'en avoir suffisamment pour faire des requêtes de test.
 
-## Insérer des lignes de données à partir du code suivant :
+## 2. Insérer des lignes de données à partir du code suivant :
 
 ### Insertion dans la table **client**
 
@@ -47,10 +47,22 @@ INSERT INTO client (ID_CLIENT, NOM, PRENOM, GENRE) VALUES (5, 'Billas', 'Jobs', 
 INSERT INTO client (ID_CLIENT, NOM, PRENOM, GENRE) VALUES (6, 'Johhny', 'Depp', 'M');
 ```
 
+### Insertion dans la table **client_ville**
+
 ```MYSQL
 INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (1, 'Tokyo');
 INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (2, 'Paris');
 INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (5, 'New-York');
 INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (6, 'Londres');
+```
+
+## 3. Pratiquer avec les requêtes
+
+Pour s'exercer sur les composantes vues en théorie, je propose ci-dessous différentes requêtes.
+
+a. Retourner l'ensemble des lignes de la table **client** en utilisant les clauses _SELECT_ et _FROM_
+
+```MYSQL
+SELECT * FROM client;
 ```
 
