@@ -10,11 +10,11 @@ Dans cette formation, nous allons aborder différentes requêtes mêlant plusieu
 * Group by & having
 * Join
 
-Mais aussi et surtout, comment configurer un espace sur son ordinateur pour exécuter des requêtes en local. Pour y parvenir, vous allez avoir besoin de différents outils open source (c'est à dire gratuit) : 
+**Mais aussi et surtout**, comment configurer un espace sur son ordinateur pour exécuter des requêtes en local. Pour y parvenir, vous allez avoir besoin de différents outils open source (c'est à dire gratuit) : 
 1. WAMP Server (MAMP Server si vous êtes sur MAC OS)
 2. MySQL Workbench (j'utilise la version 8.0 CE)
 
-Contrairement au niveau 1, l'execution des requêtes se fera sur MySQL Workbench, vous passez maintenant à un autre level :sunglasses:
+Contrairement au niveau 1, l'exécution des requêtes se fera sur MySQL Workbench, vous passez maintenant à un autre level :sunglasses:
 
 Dans ce 2ème niveau, nous allons approfondir les requêtes d'interrogation de bases (requêtes avancées) mais aussi les requêtes de paramétrages (modifier une table, ajouter une clé, etc.).
 
