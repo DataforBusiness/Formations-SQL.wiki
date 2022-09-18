@@ -40,7 +40,7 @@ Pour que vous puissiez créer une base de donnée en local ainsi qu'exécuter de
 
 WampServer est une plate-forme de développement Web sous Windows pour des applications Web dynamiques à l’aide du serveur Apache2, du langage de scripts PHP et d’une base de données MySQL. Il vous permettra de créer un serveur en local sur lequel vous pourrez héberger des bases de données.
 
-**a. Exécuter l'application **
+**a. Exécuter l'application**
 
 Lancer l'application via le menu Windows comme présenté dans la capture d'écran ci-dessous : 
 
