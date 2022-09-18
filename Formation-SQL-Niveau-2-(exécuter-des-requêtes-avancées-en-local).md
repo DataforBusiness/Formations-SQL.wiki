@@ -44,7 +44,7 @@ WampServer est une plate-forme de développement Web sous Windows pour des appli
 
 Lancer l'application via le menu Windows comme présenté dans la capture d'écran ci-dessous : 
 
-![image](https://user-images.githubusercontent.com/113702465/190924622-0aff5b4b-1009-45be-9fe5-39097e540e43.png)
+![image](https://user-images.githubusercontent.com/113702465/190924645-f97f2b61-cc44-4201-9e71-d57cebfd8806.png)
 
 
 ```MYSQL
