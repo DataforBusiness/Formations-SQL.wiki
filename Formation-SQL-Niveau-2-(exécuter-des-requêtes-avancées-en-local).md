@@ -30,8 +30,10 @@ Dans un premier temps vous allez installer Wamp Server en suivant [ce lien](http
 
 Ensuite, vous pouvez installer MySQL Workbench en suivant [ce lien](https://dev.mysql.com/downloads/workbench/)
 
-***
-Maintenant que vous êtes équipés, nous allons pouvoir passer à la suite 
+**Maintenant que vous êtes équipés, nous allons pouvoir passer à la suite **
+
+## 2. Paramétrage des outils
+
 
 ```MYSQL
 CREATE TABLE client
