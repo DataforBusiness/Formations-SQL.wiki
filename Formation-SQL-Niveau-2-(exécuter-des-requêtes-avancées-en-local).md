@@ -30,7 +30,7 @@ Dans un premier temps vous allez installer Wamp Server en suivant [ce lien](http
 
 Ensuite, vous pouvez installer MySQL Workbench en suivant [ce lien](https://dev.mysql.com/downloads/workbench/)
 
-**Maintenant que vous êtes équipés, nous allons pouvoir passer à la suite **
+**Maintenant que vous êtes équipés, nous allons pouvoir passer à la suite**
 
 ## 2. Paramétrage des outils
 
@@ -45,6 +45,10 @@ WampServer est une plate-forme de développement Web sous Windows pour des appli
 Lancer l'application via le menu Windows comme présenté dans la capture d'écran ci-dessous : 
 
 ![image](https://user-images.githubusercontent.com/113702465/190924645-f97f2b61-cc44-4201-9e71-d57cebfd8806.png)
+
+Lorsque l'application est lancée vous avez un icone W qui devient vers. Vous pouvez le voir dans le panneau en bas à gauche de votre écran (après avoir cliqué sur la flèche) 
+
+![image](https://user-images.githubusercontent.com/113702465/190924796-551ef8a2-a1cf-4e18-8518-acac093bbe87.png)
 
 
 ```MYSQL
