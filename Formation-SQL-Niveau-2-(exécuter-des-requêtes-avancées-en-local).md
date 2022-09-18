@@ -18,9 +18,20 @@ Contrairement au niveau 1, l'exécution des requêtes se fera sur MySQL Workbenc
 
 Dans ce 2ème niveau, nous allons approfondir les requêtes d'interrogation de bases (requêtes avancées) mais aussi les requêtes de paramétrages (modifier une table, ajouter une clé, etc.).
 
-## 1. Création des tables
+## 1. Installation des outils 
 
-Pour la création des tables veuillez saisir le code suivant :
+MySQL Workbench vous permettra de créer des bases de données, des tables et d'exécuter des requêtes MySQL en local sur le serveur que vous aurez créé avec WAMP.
+
+### WAMP SERVER
+
+Dans un premier temps vous allez installer Wamp Server en suivant [ce lien](https://sourceforge.net/projects/wampserver/files/WampServer%203/WampServer%203.0.0/wampserver3.2.6_x64.exe/download)
+
+### MySQL Workbench 
+
+Ensuite, vous pouvez installer MySQL Workbench en suivant [ce lien](https://dev.mysql.com/downloads/workbench/)
+
+***
+Maintenant que vous êtes équipés, nous allons pouvoir passer à la suite 
 
 ```MYSQL
 CREATE TABLE client
