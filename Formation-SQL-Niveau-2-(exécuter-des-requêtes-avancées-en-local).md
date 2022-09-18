@@ -46,7 +46,7 @@ Lancer l'application via le menu Windows comme présenté dans la capture d'écr
 
 ![image](https://user-images.githubusercontent.com/113702465/190924645-f97f2b61-cc44-4201-9e71-d57cebfd8806.png)
 
-Lorsque l'application est lancée vous avez un icone W qui devient vers. Vous pouvez le voir dans le panneau en bas à gauche de votre écran (après avoir cliqué sur la flèche) 
+Lorsque l'application est lancée vous avez une icone W qui devient verte. Vous pouvez le voir dans le panneau en bas à gauche de votre écran (après avoir cliqué sur la flèche) 
 
 ![image](https://user-images.githubusercontent.com/113702465/190924796-551ef8a2-a1cf-4e18-8518-acac093bbe87.png)
 
