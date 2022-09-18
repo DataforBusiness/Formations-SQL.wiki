@@ -50,6 +50,7 @@ Lorsque l'application est lancée vous avez une icone W qui devient verte. Vous 
 
 ![image](https://user-images.githubusercontent.com/113702465/190924796-551ef8a2-a1cf-4e18-8518-acac093bbe87.png)
 
+**ça y est votre serveur local est actif !** :sparkles:
 
 ```MYSQL
 CREATE TABLE client
