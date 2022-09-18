@@ -2,7 +2,7 @@
 
 Vous trouverez ici tout le code nécessaire aux cours dispensés sur la chaine YouTube [Data For Business](https://www.youtube.com/channel/UCr-FFU1ce_KbX4X1070PxBw) 👍 
 
-# Formation SQL Pratique des requêtes de niveau intermédiaire.
+# Formation SQL Pratique - Requêtes de niveau intermédiaire.
 
 Dans cette formation, nous allons aborder différentes requêtes mêlant plusieurs composantes comme : 
 * Select & from
@@ -34,6 +34,17 @@ Ensuite, vous pouvez installer MySQL Workbench en suivant [ce lien](https://dev.
 
 ## 2. Paramétrage des outils
 
+Pour que vous puissiez créer une base de donnée en local ainsi qu'exécuter des requêtes, suivez bien les étapes qui suivent. Si vous rencontrez des difficultés, vous pouvez m'adresser un mail à cette adresse : antoine@dataforbuisness.tech
+
+### WAMP Server
+
+WampServer est une plate-forme de développement Web sous Windows pour des applications Web dynamiques à l’aide du serveur Apache2, du langage de scripts PHP et d’une base de données MySQL. Il vous permettra de créer un serveur en local sur lequel vous pourrez héberger des bases de données.
+
+**a. Exécuter l'application **
+
+Lancer l'application via le menu Windows comme présenté dans la capture d'écran ci-dessous : 
+
+![image](https://user-images.githubusercontent.com/113702465/190924568-1bd53d52-5b1c-4fdc-b0c4-809c66856c7f.png)
 
 ```MYSQL
 CREATE TABLE client
