@@ -11,7 +11,7 @@ Dans cette formation, nous avons abordé différentes requêtes mêlant plusieur
 * Group by
 * Join
 
-Vous pouvez pratiquer directement en ligne sur le site [Paiza](https://paiza.io/) qui propose un compilateur de code MySQL en ligne, sans installer aucun logiciel. _Plutôt pratique pour s'entrainer et tests ses requêtes._ 🥇  
+Vous pouvez pratiquer directement en ligne sur le site [Paiza](https://paiza.io/) qui propose un compilateur de code MySQL en ligne, sans installer aucun logiciel. _Plutôt pratique pour s'entrainer et tester ses requêtes._ 🥇  
 
 ## 1. Création des tables
 
