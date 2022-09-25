@@ -14,6 +14,8 @@ Dans cette formation, nous allons aborder différentes requêtes mêlant plusieu
 1. WAMP Server (MAMP Server si vous êtes sur MAC OS)
 2. MySQL Workbench (j'utilise la version 8.0 CE)
 
+Cette formation se base sur les ressources trouvées sur le site [SQL.SH](https://sql.sh/)
+
 Contrairement au niveau 1, l'exécution des requêtes se fera sur MySQL Workbench, vous passez maintenant à un autre level :sunglasses:
 
 Dans ce 2ème niveau, nous allons approfondir les requêtes d'interrogation de bases (requêtes avancées) mais aussi les requêtes de paramétrages (modifier une table, ajouter une clé, etc.).
@@ -52,85 +54,25 @@ Lorsque l'application est lancée vous avez une icone W qui devient verte. Vous 
 
 **ça y est votre serveur local est actif !** :sparkles:
 
-## 2. Pratiquons le MySQL ! 
+## 2. Création des tables et insertion des données 
 
-Aujourd'hui, les bases sont volumineuses. Il va donc falloir les télécharger en suivant ce lien 
+Aujourd'hui, les bases sont volumineuses. Nous allons avoir une base de tous les départements français (101 lignes et 6 colonnes) ainsi qu'une base de toutes les villes de France (36 700 lignes et 27 colonnes). Il va donc falloir les télécharger en suivant ces liens : 
+
+### 1. Accède au code te permettant de créer et d'insérer des données dans la table département : [Table departement](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/departement.sql)
+
+### 2. Accède au code te permettant de créer et d'insérer des données dans la table villes_france: [Table villes_france](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/villes_france.sql)
+
+## 3. Pratiquons le MySQL
 
 
-```MYSQL
-CREATE TABLE client
-( 
-    ID_CLIENT integer, 
-    PRENOM varchar(100), 
-    NOM varchar(100),
-    GENRE varchar(1)
-    
-);
+a. Obtenir la liste des 10 villes les plus peuplées en 2012
 
-CREATE TABLE client_ville 
-( 
-    ID_CLIENT integer,
-    VILLE varchar(100)
-);
-```
+b. Obtenir la liste des 50 villes ayant la plus faible superficie
 
-Après avoir copié-collé le code permettant de créer les tables, vous pouvez utiliser le code suivant pour créer des lignes dans ces tables. L'objectif n'est pas de générer des millions de lignes mais d'en avoir suffisamment pour faire des requêtes de test.
+c. Obtenir la liste des départements d’outres-mer, c’est-à-dire ceux dont le numéro de département commencent par “97”
 
-## 2. Insertion des données
+d. Obtenir le nom des 10 villes les plus peuplées en 2012, ainsi que le nom du département associé
 
-Insérer des lignes de données à partir du code suivant :
+e. Obtenir la liste du nom de chaque département, associé à son code et du nombre de commune au sein de ces département, en triant afin d’obtenir en priorité les départements qui possèdent le plus de communes
 
-### Insertion dans la table **client**
-
-```MYSQL
-INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (1, 'Cathy', 'Tuche', 'F');
-INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (2, 'Mike', 'Tyson', 'M');
-INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (3, 'Bill', 'Keaton', 'F');
-INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (4, 'Billus', 'Mercury', 'M');
-INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (5, 'Billas', 'Jobs', 'F');
-INSERT INTO client (ID_CLIENT, PRENOM, NOM, GENRE) VALUES (6, 'Johhny', 'Depp', 'M');
-```
-
-### Insertion dans la table **client_ville**
-
-```MYSQL
-INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (1, 'Tokyo');
-INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (2, 'Paris');
-INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (5, 'New-York');
-INSERT INTO client_ville (ID_CLIENT, VILLE) VALUES (6, 'Londres');
-```
-
-## 3. Pratiquer les requêtes
-
-Pour s'exercer sur les composantes vues en théorie, je propose ci-dessous différentes requêtes. Pour rappel, vous pouvez tester ces requêtes directement en ligne sur [Paiza](https://paiza.io/). Seul prérequis, avoir suivi les étapes précédentes 1 et 2
-
-a. Retourner l'ensemble des lignes de la table **client** en utilisant les clauses _SELECT_ et _FROM_
-
-```MYSQL
-SELECT * FROM client;
-```
-
-b. Retourner les lignes dont les prénoms commencent par "Bi" de la table **client**  _SELECT_, _FROM_, _WHERE_ et _LIKE_
-
-```MYSQL
-SELECT * FROM client WHERE PRENOM LIKE "Bi%";
-```
-
-c. Retourner l'ensemble des lignes de la table **client** en ordonnant par les nom par ordre alphabétique. Utilisez les clauses _SELECT_, _FROM_ et _ORDER BY_
-
-```MYSQL
-SELECT * FROM client ORDER BY NOM ASC;
-```
-
-d. Retourner le nombre de Femmes et d'Hommes dans la base **client** en utilisant les clauses _SELECT_, _FROM_ et _GROUP BY_
-
-```MYSQL
-SELECT GENRE, count(*) as 'Nombre' FROM client GROUP BY GENRE;
-```
-
-e. Retourner le prénom, nom, genre et ville de la table **client** (même ceux absent de la table **client_ville**) en utilisant les clauses _SELECT_, _FROM_ et _JOIN_
-
-```MYSQL
-SELECT PRENOM, NOM, GENRE, VILLE FROM client cl 
-LEFT JOIN client_ville cv on cl.ID_CLIENT = cv.ID_CLIENT;
-```
+Pour télécharger les solutions tu peux te rendre sur le lien suivant : 
