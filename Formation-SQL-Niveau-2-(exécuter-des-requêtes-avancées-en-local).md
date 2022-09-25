@@ -74,4 +74,4 @@ d. Obtenir le nom des 10 villes les plus peuplées en 2012, ainsi que le nom du 
 
 e. Obtenir la liste du nom de chaque département, associé à son code et du nombre de commune au sein de ces département, en triant afin d’obtenir en priorité les départements qui possèdent le plus de communes
 
-Pour télécharger les solutions tu peux te rendre sur le lien suivant : 
+Pour télécharger les solutions clique [ici](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/Solution%20aux%20requ%C3%AAtes%20(MySQL%20niveau%20avanc%C3%A9)%20-%20Partie%201.sql)
