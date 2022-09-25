@@ -52,6 +52,11 @@ Lorsque l'application est lancée vous avez une icone W qui devient verte. Vous 
 
 **ça y est votre serveur local est actif !** :sparkles:
 
+## 2. Pratiquons le MySQL ! 
+
+Aujourd'hui, les bases sont volumineuses. Il va donc falloir les télécharger en suivant ce lien 
+
+
 ```MYSQL
 CREATE TABLE client
 ( 
