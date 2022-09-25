@@ -58,12 +58,11 @@ Lorsque l'application est lancée vous avez une icone W qui devient verte. Vous 
 
 Aujourd'hui, les bases sont volumineuses. Nous allons avoir une base de tous les départements français (101 lignes et 6 colonnes) ainsi qu'une base de toutes les villes de France (36 700 lignes et 27 colonnes). Il va donc falloir les télécharger en suivant ces liens : 
 
-### 1. Accède au code te permettant de créer et d'insérer des données dans la table département : [Table departement](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/departement.sql)
+1. Accède au code te permettant de créer et d'insérer des données dans la table département : [Table departement](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/departement.sql)
 
-### 2. Accède au code te permettant de créer et d'insérer des données dans la table villes_france: [Table villes_france](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/villes_france.sql)
+2. Accède au code te permettant de créer et d'insérer des données dans la table villes_france: [Table villes_france](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/villes_france.sql)
 
 ## 3. Pratiquons le MySQL
-
 
 a. Obtenir la liste des 10 villes les plus peuplées en 2012
 
