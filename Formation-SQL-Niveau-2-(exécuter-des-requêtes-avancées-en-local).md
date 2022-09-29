@@ -66,8 +66,7 @@ Tu peux maintenant créer une base de données en cliquant sur "Nouvelle base de
 
 Donne lui le nom que tu veux mais surtout met "utf8_general_ci" 
 
-![Image4](https://user-images.githubusercontent.com/113702465/193126773-a2774cc3-c479-4236-8908-11102d489daf.png)
-
+<img width="567" alt="Image4" src="https://user-images.githubusercontent.com/113702465/193127793-69f95470-3fb4-4a27-b1f6-f7640b14092f.png">
 
 Ta première base de données est créée ! :heart_eyes:
 
