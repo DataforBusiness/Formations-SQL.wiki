@@ -92,5 +92,5 @@ j. Obtenir la liste des départements qui possèdent plus de 2 millions d’habi
 
 k. Remplacez les tirets par un espace vide, pour toutes les villes commençant par “SAINT-” (dans la colonne qui contient les noms en majuscule)
 
-Pour télécharger les solutions de la première partie clique [ici](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/Solution%20aux%20requ%C3%AAtes%20(MySQL%20niveau%20avanc%C3%A9)%20-%20Partie%201.sql)
+Pour télécharger les solutions de la première partie clique [ici](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/Solution%20aux%20requ%C3%AAtes%20(MySQL%20niveau%20avanc%C3%A9)%20-%20Partie%202.sql)
 
