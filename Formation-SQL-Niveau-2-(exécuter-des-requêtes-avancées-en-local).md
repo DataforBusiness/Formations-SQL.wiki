@@ -60,7 +60,16 @@ Une fenêtre de connexion va apparaitre avec comme identifiant de connexion "roo
 
 ![Image 2](https://user-images.githubusercontent.com/113702465/193123467-98e97a7d-4d28-4594-b292-98cc83c807ef.png)
 
+Tu peux maintenant créer une base de données en cliquant sur "Nouvelle base de données : 
 
+![Image3](https://user-images.githubusercontent.com/113702465/193124795-76be14e0-5e66-4766-899e-575e323f8d10.png)
+
+Donne lui le nom que tu veux mais surtout met "utf8_general_ci" 
+
+![Image4](https://user-images.githubusercontent.com/113702465/193126773-a2774cc3-c479-4236-8908-11102d489daf.png)
+
+
+Ta première base de données est créée ! :heart_eyes:
 
 ## 2. Création des tables et insertion des données 
 
@@ -69,6 +78,12 @@ Aujourd'hui, les bases sont volumineuses. Nous allons avoir une base de tous les
 1. Accède au code te permettant de créer et d'insérer des données dans la table département : [Table departement](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/departement.sql)
 
 2. Accède au code te permettant de créer et d'insérer des données dans la table villes_france: [Table villes_france](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/villes_france.sql)
+
+Pour créer les tables, tu n'as qu'à copier-coller les deux codes ci-dessus dans l'espace SQL de PhpMyAdmin comme sur l'image ci-dessous : 
+
+<img width="685" alt="Image5" src="https://user-images.githubusercontent.com/113702465/193127344-3d03a91a-8dd0-405b-87b7-4c0f7bdc3c6b.png">
+
+Tu es enfin prêt pour exécuter tes requêtes sur MySQL Workbench ou directement sur PhpMyAdmin.
 
 ## 3. Pratiquons le MySQL
 
