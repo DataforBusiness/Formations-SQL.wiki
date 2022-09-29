@@ -58,7 +58,7 @@ Lorsque l'application est lancée vous avez une icone W qui devient verte. Vous 
 
 Une fenêtre de connexion va apparaitre avec comme identifiant de connexion "root". Tu n'as pas besoin de saisir de mot de passe : 
 
-![Image 2](https://user-images.githubusercontent.com/113702465/193123192-f6ff8a4f-143c-4226-b12a-1eff92f3cc23.png)
+![Image 2](https://user-images.githubusercontent.com/113702465/193123467-98e97a7d-4d28-4594-b292-98cc83c807ef.png)
 
 
 
