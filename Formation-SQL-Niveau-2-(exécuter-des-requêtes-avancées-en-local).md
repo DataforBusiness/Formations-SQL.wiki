@@ -52,11 +52,15 @@ Lorsque l'application est lancée vous avez une icone W qui devient verte. Vous 
 
 ![image](https://user-images.githubusercontent.com/113702465/190924796-551ef8a2-a1cf-4e18-8518-acac093bbe87.png)
 
-Maintenant que le serveur est allumé, vous allez pouvoir accéder à l'outil d'administration de vos bases de données : PhpMyAdmin. Pour y accéder cliquez sur le logo W en bas à droite de votre écran puis sur PhpMyAdmin : 
+**ça y est votre serveur local est actif !** :sparkles: tu vas pouvoir accéder à l'outil d'administration de tes bases de données : PhpMyAdmin. Pour y accéder clique sur le logo W en bas à droite de ton écran puis sur PhpMyAdmin : 
 
 ![Image 1](https://user-images.githubusercontent.com/113702465/193120938-d67fd3de-ea97-4968-85bf-e18433ce15d3.png)
 
-**ça y est votre serveur local est actif !** :sparkles:
+Une fenêtre de connexion va apparaitre avec comme identifiant de connexion "root". Tu n'as pas besoin de saisir de mot de passe : 
+
+![Image 2](https://user-images.githubusercontent.com/113702465/193123192-f6ff8a4f-143c-4226-b12a-1eff92f3cc23.png)
+
+
 
 ## 2. Création des tables et insertion des données 
 
