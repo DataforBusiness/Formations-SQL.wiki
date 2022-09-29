@@ -64,6 +64,8 @@ Aujourd'hui, les bases sont volumineuses. Nous allons avoir une base de tous les
 
 ## 3. Pratiquons le MySQL
 
+### Première partie des requêtes
+
 a. Obtenir la liste des 10 villes les plus peuplées en 2012
 
 b. Obtenir la liste des 50 villes ayant la plus faible superficie
@@ -74,4 +76,21 @@ d. Obtenir le nom des 10 villes les plus peuplées en 2012, ainsi que le nom du 
 
 e. Obtenir la liste du nom de chaque département, associé à son code et du nombre de commune au sein de ces département, en triant afin d’obtenir en priorité les départements qui possèdent le plus de communes
 
-Pour télécharger les solutions clique [ici](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/Solution%20aux%20requ%C3%AAtes%20(MySQL%20niveau%20avanc%C3%A9)%20-%20Partie%201.sql)
+Pour télécharger les solutions de la première partie clique [ici](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/Solution%20aux%20requ%C3%AAtes%20(MySQL%20niveau%20avanc%C3%A9)%20-%20Partie%201.sql)
+
+### Deuxième partie des requêtes
+
+f. Obtenir la liste des 10 plus grands départements, en terme de superficie
+
+g. Compter le nombre de villes dont le nom commence par “Saint”
+
+h. Obtenir la liste des villes qui ont un nom existants plusieurs fois, et trier afin d’obtenir en premier  celles dont le nom est le plus souvent utilisé par plusieurs communes
+
+i. Obtenir en une seule requête SQL la liste des villes dont la superficie est supérieur à la superficie moyenne
+
+j. Obtenir la liste des départements qui possèdent plus de 2 millions d’habitants
+
+k. Remplacez les tirets par un espace vide, pour toutes les villes commençant par “SAINT-” (dans la colonne qui contient les noms en majuscule)
+
+Pour télécharger les solutions de la première partie clique [ici](https://github.com/DataforBusiness/Formations-SQL/blob/Principale/Solution%20aux%20requ%C3%AAtes%20(MySQL%20niveau%20avanc%C3%A9)%20-%20Partie%201.sql)
+
